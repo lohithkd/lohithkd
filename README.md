@@ -14,6 +14,16 @@ Sinric Pro passes the command to my ESP32. The firmware pulls GPIO 5 low, switch
 
 [Read the firmware](https://github.com/lohithkd/ESP32_Home_Appliance_Control_Alexa/blob/main/ESP32_Alexa_Home_Automation/ESP32_Alexa_Home_Automation.ino) · [Set up Sinric Pro](https://github.com/lohithkd/ESP32_Home_Appliance_Control_Alexa/blob/main/docs/SINRIC_PRO_SETUP.md) · [Connect Alexa](https://github.com/lohithkd/ESP32_Home_Appliance_Control_Alexa/blob/main/docs/ALEXA_SETUP.md)
 
+### [Battery energy tracker](https://github.com/lohithkd/embedded-sensor-lab/tree/main/battery)
+
+What happens to the watt-hour total when a sensor stops reporting? This C++ demo tracks charge and discharge, flags missing intervals and handles timer rollover.
+
+### [Ultrasonic obstacle monitor](https://github.com/lohithkd/embedded-sensor-lab/tree/main/obstacle)
+
+One close echo triggers STOP. Three clear readings are needed to recover. The monitor reports UNKNOWN when readings go stale.
+
+[Run both simulations](https://github.com/lohithkd/embedded-sensor-lab#run-both-demos-and-the-tests) · [See the C++ tests](https://github.com/lohithkd/embedded-sensor-lab/blob/main/tests.cpp)
+
 ### On my workbench
 
 - **Two-wheel robot** — I steer the robot with Blynk. An L298N drives the two DC motors while the ESP32 moves the head and arms with three servos.
